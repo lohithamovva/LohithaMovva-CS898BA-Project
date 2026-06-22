@@ -1,7 +1,7 @@
 # CS 898BA — Project Pitch (Proposal)
 
 **Project Title:** Real-Time Vehicle Detection and Counting from Traffic Footage
-**Student:** Lohitha
+**Student:** Lohitha Movva
 **Course:** CS 898BA — Computer Vision
 **Instructor:** Cody Farlow (cody.farlow@wichita.edu)
 **Milestone:** 1 of 3 — Project Pitch (Proposal)
@@ -170,7 +170,7 @@ stage) so engineering decisions are justified with data, as the rubric requires.
 
 - [x] Problem, dataset, methods, literature review, alternatives, justification, and
       image-processing plan (this document).
-- [x] Git repository named `Lohitha<Lastname>-CS898BA-Project`.
+- [x] Git repository named `LohithaMovva-CS898BA-Project`.
 - [x] Initial commit with a "Hello World" Python program.
 - [x] AI-usage tracking file (`AI_USAGE.md`).
 - [ ] Pitch presentation video (YouTube) + slide deck (outline in `SLIDES.md`).
@@ -179,15 +179,31 @@ stage) so engineering decisions are justified with data, as the rubric requires.
 
 ## 10. References
 
-1. Ren, He, Girshick, Sun. *Faster R-CNN.* NeurIPS 2015.
-2. Liu et al. *SSD: Single Shot MultiBox Detector.* ECCV 2016.
-3. Redmon et al. *You Only Look Once.* CVPR 2016.
-4. Jocher et al. *Ultralytics YOLOv8.* 2023.
-5. Carion et al. *End-to-End Object Detection with Transformers (DETR).* ECCV 2020.
-6. Bewley et al. *Simple Online and Realtime Tracking (SORT).* ICIP 2016.
-7. Wojke et al. *Simple Online and Realtime Tracking with a Deep Association Metric
-   (DeepSORT).* ICIP 2017.
-8. Zhang et al. *ByteTrack: Multi-Object Tracking by Associating Every Detection Box.*
-   ECCV 2022.
-9. Wen et al. *UA-DETRAC: A New Benchmark and Protocol for Multi-Object Detection and
-   Tracking.* CVIU 2020.
+1. Ren, S., He, K., Girshick, R., Sun, J. *Faster R-CNN: Towards Real-Time Object
+   Detection with Region Proposal Networks.* NeurIPS 2015, pp. 91–99.
+   arXiv:1506.01497. https://arxiv.org/abs/1506.01497
+2. Liu, W., Anguelov, D., Erhan, D., Szegedy, C., Reed, S., Fu, C.-Y., Berg, A. C.
+   *SSD: Single Shot MultiBox Detector.* ECCV 2016, LNCS 9905, pp. 21–37.
+   DOI: 10.1007/978-3-319-46448-0_2. https://doi.org/10.1007/978-3-319-46448-0_2
+3. Redmon, J., Divvala, S., Girshick, R., Farhadi, A. *You Only Look Once: Unified,
+   Real-Time Object Detection.* CVPR 2016, pp. 779–788.
+   DOI: 10.1109/CVPR.2016.91. https://doi.org/10.1109/CVPR.2016.91
+4. Jocher, G., Chaurasia, A., Qiu, J. *Ultralytics YOLOv8* (software), 2023.
+   https://github.com/ultralytics/ultralytics
+5. Carion, N., Massa, F., Synnaeve, G., Usunier, N., Kirillov, A., Zagoruyko, S.
+   *End-to-End Object Detection with Transformers (DETR).* ECCV 2020, LNCS 12346.
+   DOI: 10.1007/978-3-030-58452-8_13. https://doi.org/10.1007/978-3-030-58452-8_13
+6. Bewley, A., Ge, Z., Ott, L., Ramos, F., Upcroft, B. *Simple Online and Realtime
+   Tracking (SORT).* ICIP 2016.
+   DOI: 10.1109/ICIP.2016.7533003. https://doi.org/10.1109/ICIP.2016.7533003
+7. Wojke, N., Bewley, A., Paulus, D. *Simple Online and Realtime Tracking with a Deep
+   Association Metric (DeepSORT).* ICIP 2017, pp. 3645–3649.
+   DOI: 10.1109/ICIP.2017.8296962. https://doi.org/10.1109/ICIP.2017.8296962
+8. Zhang, Y., Sun, P., Jiang, Y., Yu, D., Weng, F., Yuan, Z., Luo, P., Liu, W.,
+   Wang, X. *ByteTrack: Multi-Object Tracking by Associating Every Detection Box.*
+   ECCV 2022, LNCS 13682, pp. 1–21.
+   DOI: 10.1007/978-3-031-20047-2_1. https://doi.org/10.1007/978-3-031-20047-2_1
+9. Wen, L., Du, D., Cai, Z., Lei, Z., Chang, M.-C., Qi, H., Lim, J., Yang, M.-H.,
+   Lyu, S. *UA-DETRAC: A New Benchmark and Protocol for Multi-Object Detection and
+   Tracking.* Computer Vision and Image Understanding (CVIU), vol. 193, 2020.
+   DOI: 10.1016/j.cviu.2020.102907. https://doi.org/10.1016/j.cviu.2020.102907

@@ -1,4 +1,4 @@
-# Lohitha-CS898BA-Project
+# LohithaMovva-CS898BA-Project
 
 **Real-Time Vehicle Detection and Counting from Traffic Footage**
 
@@ -20,7 +20,9 @@ traffic-flow rates from roadside camera footage.
 | File | Description |
 |------|-------------|
 | `PROPOSAL.md` | Full project proposal (problem, dataset, methods, lit review, alternatives, image processing) |
-| `SLIDES.md` | Outline for the pitch presentation video |
+| `PITCH_DECK.pptx` | Designed pitch slide deck (10 slides) for the presentation video |
+| `SLIDES.md` | Slide-by-slide outline / speaking script for the pitch video |
+| `build_deck.py` | Script that generates `PITCH_DECK.pptx` (python-pptx) |
 | `hello_world.py` | Initial commit Hello World program |
 | `AI_USAGE.md` | Log of AI tool usage |
 
@@ -34,4 +36,4 @@ Primary: **UA-DETRAC** traffic surveillance benchmark. Backups: BDD100K, AI City
 Challenge, GRAM-RTM.
 
 ## Author
-Lohitha — CS 898BA, Wichita State University
+Lohitha Movva — CS 898BA, Wichita State University
