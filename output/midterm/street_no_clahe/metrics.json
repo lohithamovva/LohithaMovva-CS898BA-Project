@@ -1,0 +1,17 @@
+{
+  "video": "data/street.mp4",
+  "model": "yolov8n.pt",
+  "pipeline": "denoise+shadow+roi",
+  "frames": 905,
+  "elapsed_s": 17.83,
+  "fps": 50.74,
+  "total_count": 9,
+  "per_class": {
+    "car": 9
+  },
+  "direction": {
+    "up": 0,
+    "down": 9
+  },
+  "unique_tracks": 54
+}

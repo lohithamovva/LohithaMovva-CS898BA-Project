@@ -1,0 +1,15 @@
+video,run,pipeline,frames,fps,total_count,per_class,unique_tracks
+highway_720p,full,denoise+clahe+shadow+roi,538,26.35,10,"{""car"": 8, ""truck"": 2}",23
+highway_720p,no_clahe,denoise+shadow+roi,538,33.71,10,"{""car"": 8, ""truck"": 2}",22
+highway_720p,no_roi,denoise+clahe+shadow,538,27.81,10,"{""car"": 8, ""truck"": 2}",21
+highway_720p,no_shadow,denoise+clahe+roi,538,32.42,10,"{""car"": 8, ""truck"": 2}",22
+highway_720p,no_denoise,clahe+shadow+roi,538,31.92,10,"{""car"": 8, ""truck"": 2}",24
+highway_720p,raw,raw,538,56.55,10,"{""car"": 8, ""truck"": 2}",26
+highway_720p,classical,none,538,93.5,13,null,41
+street,full,denoise+clahe+shadow+roi,905,47.18,8,"{""truck"": 2, ""car"": 6}",56
+street,no_clahe,denoise+shadow+roi,905,50.74,9,"{""car"": 9}",54
+street,no_roi,denoise+clahe+shadow,905,47.54,8,"{""truck"": 1, ""car"": 7}",61
+street,no_shadow,denoise+clahe+roi,905,51.31,8,"{""car"": 7, ""truck"": 1}",52
+street,no_denoise,clahe+shadow+roi,905,49.71,9,"{""truck"": 2, ""car"": 7}",59
+street,raw,raw,905,61.28,9,"{""truck"": 2, ""car"": 7}",52
+street,classical,none,905,204.5,24,null,209

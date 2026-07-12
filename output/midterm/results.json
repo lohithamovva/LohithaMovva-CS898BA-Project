@@ -1,0 +1,267 @@
+[
+  {
+    "video_name": "highway_720p",
+    "run": "full",
+    "video": "data/highway_720p.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "denoise+clahe+shadow+roi",
+    "frames": 538,
+    "elapsed_s": 20.42,
+    "fps": 26.35,
+    "total_count": 10,
+    "per_class": {
+      "car": 8,
+      "truck": 2
+    },
+    "direction": {
+      "up": 3,
+      "down": 7
+    },
+    "unique_tracks": 23
+  },
+  {
+    "video_name": "highway_720p",
+    "run": "no_clahe",
+    "video": "data/highway_720p.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "denoise+shadow+roi",
+    "frames": 538,
+    "elapsed_s": 15.96,
+    "fps": 33.71,
+    "total_count": 10,
+    "per_class": {
+      "car": 8,
+      "truck": 2
+    },
+    "direction": {
+      "up": 3,
+      "down": 7
+    },
+    "unique_tracks": 22
+  },
+  {
+    "video_name": "highway_720p",
+    "run": "no_roi",
+    "video": "data/highway_720p.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "denoise+clahe+shadow",
+    "frames": 538,
+    "elapsed_s": 19.34,
+    "fps": 27.81,
+    "total_count": 10,
+    "per_class": {
+      "car": 8,
+      "truck": 2
+    },
+    "direction": {
+      "up": 3,
+      "down": 7
+    },
+    "unique_tracks": 21
+  },
+  {
+    "video_name": "highway_720p",
+    "run": "no_shadow",
+    "video": "data/highway_720p.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "denoise+clahe+roi",
+    "frames": 538,
+    "elapsed_s": 16.59,
+    "fps": 32.42,
+    "total_count": 10,
+    "per_class": {
+      "car": 8,
+      "truck": 2
+    },
+    "direction": {
+      "up": 3,
+      "down": 7
+    },
+    "unique_tracks": 22
+  },
+  {
+    "video_name": "highway_720p",
+    "run": "no_denoise",
+    "video": "data/highway_720p.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "clahe+shadow+roi",
+    "frames": 538,
+    "elapsed_s": 16.85,
+    "fps": 31.92,
+    "total_count": 10,
+    "per_class": {
+      "car": 8,
+      "truck": 2
+    },
+    "direction": {
+      "up": 3,
+      "down": 7
+    },
+    "unique_tracks": 24
+  },
+  {
+    "video_name": "highway_720p",
+    "run": "raw",
+    "video": "data/highway_720p.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "raw",
+    "frames": 538,
+    "elapsed_s": 9.51,
+    "fps": 56.55,
+    "total_count": 10,
+    "per_class": {
+      "car": 8,
+      "truck": 2
+    },
+    "direction": {
+      "up": 3,
+      "down": 7
+    },
+    "unique_tracks": 26
+  },
+  {
+    "video_name": "highway_720p",
+    "run": "classical",
+    "pipeline": "none",
+    "per_class": null,
+    "direction": null,
+    "video": "data/highway_720p.mp4",
+    "frames": 538,
+    "elapsed_s": 5.75,
+    "fps": 93.5,
+    "total_count": 13,
+    "unique_tracks": 41
+  },
+  {
+    "video_name": "street",
+    "run": "full",
+    "video": "data/street.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "denoise+clahe+shadow+roi",
+    "frames": 905,
+    "elapsed_s": 19.18,
+    "fps": 47.18,
+    "total_count": 8,
+    "per_class": {
+      "truck": 2,
+      "car": 6
+    },
+    "direction": {
+      "up": 0,
+      "down": 8
+    },
+    "unique_tracks": 56
+  },
+  {
+    "video_name": "street",
+    "run": "no_clahe",
+    "video": "data/street.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "denoise+shadow+roi",
+    "frames": 905,
+    "elapsed_s": 17.83,
+    "fps": 50.74,
+    "total_count": 9,
+    "per_class": {
+      "car": 9
+    },
+    "direction": {
+      "up": 0,
+      "down": 9
+    },
+    "unique_tracks": 54
+  },
+  {
+    "video_name": "street",
+    "run": "no_roi",
+    "video": "data/street.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "denoise+clahe+shadow",
+    "frames": 905,
+    "elapsed_s": 19.04,
+    "fps": 47.54,
+    "total_count": 8,
+    "per_class": {
+      "truck": 1,
+      "car": 7
+    },
+    "direction": {
+      "up": 0,
+      "down": 8
+    },
+    "unique_tracks": 61
+  },
+  {
+    "video_name": "street",
+    "run": "no_shadow",
+    "video": "data/street.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "denoise+clahe+roi",
+    "frames": 905,
+    "elapsed_s": 17.64,
+    "fps": 51.31,
+    "total_count": 8,
+    "per_class": {
+      "car": 7,
+      "truck": 1
+    },
+    "direction": {
+      "up": 0,
+      "down": 8
+    },
+    "unique_tracks": 52
+  },
+  {
+    "video_name": "street",
+    "run": "no_denoise",
+    "video": "data/street.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "clahe+shadow+roi",
+    "frames": 905,
+    "elapsed_s": 18.21,
+    "fps": 49.71,
+    "total_count": 9,
+    "per_class": {
+      "truck": 2,
+      "car": 7
+    },
+    "direction": {
+      "up": 0,
+      "down": 9
+    },
+    "unique_tracks": 59
+  },
+  {
+    "video_name": "street",
+    "run": "raw",
+    "video": "data/street.mp4",
+    "model": "yolov8n.pt",
+    "pipeline": "raw",
+    "frames": 905,
+    "elapsed_s": 14.77,
+    "fps": 61.28,
+    "total_count": 9,
+    "per_class": {
+      "truck": 2,
+      "car": 7
+    },
+    "direction": {
+      "up": 0,
+      "down": 9
+    },
+    "unique_tracks": 52
+  },
+  {
+    "video_name": "street",
+    "run": "classical",
+    "pipeline": "none",
+    "per_class": null,
+    "direction": null,
+    "video": "data/street.mp4",
+    "frames": 905,
+    "elapsed_s": 4.43,
+    "fps": 204.5,
+    "total_count": 24,
+    "unique_tracks": 209
+  }
+]
