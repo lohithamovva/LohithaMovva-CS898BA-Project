@@ -1,0 +1,6 @@
+ultralytics>=8.4
+opencv-python>=4.10
+numpy>=1.26
+matplotlib>=3.8
+lap>=0.5
+python-pptx>=1.0

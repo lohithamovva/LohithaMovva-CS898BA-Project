@@ -11,3 +11,4 @@ env/
 data/
 datasets/
 runs/
+output/**/annotated.mp4
