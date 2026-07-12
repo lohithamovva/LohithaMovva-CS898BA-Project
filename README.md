@@ -46,7 +46,7 @@ proposal, now demonstrated with data. Full ablation grid, plots, and discussion 
 | `src/classical_baseline.py` | MOG2 + contour blobs + centroid tracker baseline |
 | `src/run_experiments.py` | Runs both systems + all ablations; writes CSV/JSON/plots |
 | `output/midterm/` | Results: metrics, comparison charts, pipeline figure, sample frames |
-| `PITCH_DECK.pptx` / `build_deck.py` | Milestone 1 slide deck + generator |
+| `PITCH_DECK.pptx` | Milestone 1 slide deck |
 | `MIDTERM_DECK.pptx` / `build_midterm_deck.py` | Milestone 2 slide deck + generator |
 | `SLIDES.md` / `MIDTERM_SLIDES.md` | Slide outlines / speaking scripts |
 | `AI_USAGE.md` | Log of AI tool usage |
