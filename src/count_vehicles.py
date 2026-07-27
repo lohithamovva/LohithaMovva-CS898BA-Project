@@ -83,8 +83,10 @@ def annotate(frame, boxes, counter, line_y, fps_now, label):
 
 
 def run(video: str, out_dir: str, cfg: PreprocessConfig, model_name: str = "yolov8n.pt",
-        conf: float = 0.3, line_rel: float = 0.55, save_video: bool = True,
-        max_frames: int | None = None) -> dict:
+        conf: float = 0.3, iou: float = 0.7, imgsz: int = 640,
+        line_rel: float = 0.55, save_video: bool = True,
+        max_frames: int | None = None,
+        frame_transform=None) -> dict:
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     model = YOLO(model_name)
@@ -111,10 +113,13 @@ def run(video: str, out_dir: str, cfg: PreprocessConfig, model_name: str = "yolo
         if not ok or (max_frames and n >= max_frames):
             break
         n += 1
+        if frame_transform is not None:
+            frame = frame_transform(frame)
         processed = pre(frame)
 
         results = model.track(processed, persist=True, tracker="bytetrack.yaml",
-                              conf=conf, classes=list(VEHICLE_CLASSES),
+                              conf=conf, iou=iou, imgsz=imgsz,
+                              classes=list(VEHICLE_CLASSES),
                               verbose=False)
         boxes = []
         r = results[0]
@@ -147,6 +152,9 @@ def run(video: str, out_dir: str, cfg: PreprocessConfig, model_name: str = "yolo
         "video": video,
         "model": model_name,
         "pipeline": cfg.label(),
+        "conf": conf,
+        "iou": iou,
+        "imgsz": imgsz,
         "frames": n,
         "elapsed_s": round(elapsed, 2),
         "fps": round(n / elapsed, 2),
@@ -166,6 +174,10 @@ def parse_args():
     p.add_argument("--out", default="output/run")
     p.add_argument("--model", default="yolov8n.pt")
     p.add_argument("--conf", type=float, default=0.3)
+    p.add_argument("--iou", type=float, default=0.7,
+                   help="NMS IoU threshold")
+    p.add_argument("--imgsz", type=int, default=640,
+                   help="inference image size")
     p.add_argument("--line", type=float, default=0.55,
                    help="counting line as fraction of frame height")
     p.add_argument("--max-frames", type=int, default=None)
@@ -181,5 +193,6 @@ if __name__ == "__main__":
         denoise=not a.no_denoise, clahe=not a.no_clahe,
         shadow=not a.no_shadow, roi=not a.no_roi,
     )
-    run(a.video, a.out, cfg, model_name=a.model, conf=a.conf,
-        line_rel=a.line, save_video=not a.no_video, max_frames=a.max_frames)
+    run(a.video, a.out, cfg, model_name=a.model, conf=a.conf, iou=a.iou,
+        imgsz=a.imgsz, line_rel=a.line, save_video=not a.no_video,
+        max_frames=a.max_frames)

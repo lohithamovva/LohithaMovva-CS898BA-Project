@@ -12,3 +12,4 @@ data/
 datasets/
 runs/
 output/**/annotated.mp4
+output/final/_tmp_*.mp4
