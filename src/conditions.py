@@ -66,8 +66,9 @@ def harsh_shadow(frame: np.ndarray) -> np.ndarray:
     """Simulate hard cast shadows: darken a large lower-road band."""
     out = frame.copy().astype(np.float32)
     h, w = out.shape[:2]
-    band = np.linspace(1.0, 0.35, h // 2)[:, None]
-    out[h // 2 :, :, :] *= band
+    half = h // 2
+    band = np.linspace(1.0, 0.35, h - half, dtype=np.float32).reshape(-1, 1, 1)
+    out[half:, :, :] *= band
     return out.clip(0, 255).astype(np.uint8)
 
 

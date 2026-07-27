@@ -327,10 +327,28 @@ def main() -> None:
         best = select_best_hp(hp_rows)
         print(f"Selected hyperparameters: {best}")
         hp_charts(hp_rows, OUT)
+        (OUT / "best_hyperparameters.json").write_text(json.dumps(best, indent=2))
     else:
-        best = {"conf": DEFAULT_CONF, "iou": DEFAULT_IOU, "imgsz": DEFAULT_IMGSZ}
+        best_path = OUT / "best_hyperparameters.json"
+        if best_path.exists():
+            best = json.loads(best_path.read_text())
+            print(f"Loaded hyperparameters: {best}")
+        else:
+            best = {"conf": DEFAULT_CONF, "iou": DEFAULT_IOU, "imgsz": DEFAULT_IMGSZ}
+            print(f"Using default hyperparameters: {best}")
+        # reload prior HP rows if present so charts/CSV stay complete
+        prior = OUT / "results.json"
+        if prior.exists():
+            try:
+                prev = json.loads(prior.read_text())
+                all_rows.extend([r for r in prev if r.get("kind") == "hp"])
+            except json.JSONDecodeError:
+                pass
 
-    (OUT / "best_hyperparameters.json").write_text(json.dumps(best, indent=2))
+    if not a.skip_hp:
+        pass  # already written above
+    else:
+        (OUT / "best_hyperparameters.json").write_text(json.dumps(best, indent=2))
 
     if not a.skip_conditions:
         print("=== Per-condition evaluation ===")
