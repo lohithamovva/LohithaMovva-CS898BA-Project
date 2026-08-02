@@ -1,0 +1,21 @@
+{
+  "video": "data/highway_720p.mp4",
+  "model": "yolov8n.pt",
+  "pipeline": "denoise+clahe+shadow+roi",
+  "conf": 0.3,
+  "iou": 0.7,
+  "imgsz": 416,
+  "frames": 538,
+  "elapsed_s": 15.19,
+  "fps": 35.43,
+  "total_count": 9,
+  "per_class": {
+    "car": 7,
+    "truck": 2
+  },
+  "direction": {
+    "up": 3,
+    "down": 6
+  },
+  "unique_tracks": 20
+}

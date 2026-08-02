@@ -1,0 +1,22 @@
+{
+  "video": "data/highway_720p.mp4",
+  "model": "yolov8n.pt",
+  "pipeline": "raw",
+  "conf": 0.4,
+  "iou": 0.7,
+  "imgsz": 640,
+  "frames": 538,
+  "elapsed_s": 11.1,
+  "fps": 48.45,
+  "total_count": 10,
+  "per_class": {
+    "car": 8,
+    "bus": 1,
+    "truck": 1
+  },
+  "direction": {
+    "up": 3,
+    "down": 7
+  },
+  "unique_tracks": 20
+}

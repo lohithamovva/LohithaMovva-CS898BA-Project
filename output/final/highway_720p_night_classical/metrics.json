@@ -1,0 +1,10 @@
+{
+  "video": "output/final/_tmp_highway_720p_night.mp4",
+  "method": "MOG2 + contour blobs + centroid tracker",
+  "frames": 538,
+  "elapsed_s": 4.6,
+  "fps": 116.99,
+  "total_count": 11,
+  "per_class": null,
+  "unique_tracks": 46
+}

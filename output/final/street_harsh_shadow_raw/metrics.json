@@ -1,0 +1,21 @@
+{
+  "video": "data/street.mp4",
+  "model": "yolov8n.pt",
+  "pipeline": "raw",
+  "conf": 0.4,
+  "iou": 0.7,
+  "imgsz": 640,
+  "frames": 905,
+  "elapsed_s": 16.75,
+  "fps": 54.04,
+  "total_count": 8,
+  "per_class": {
+    "truck": 2,
+    "car": 6
+  },
+  "direction": {
+    "up": 0,
+    "down": 8
+  },
+  "unique_tracks": 35
+}

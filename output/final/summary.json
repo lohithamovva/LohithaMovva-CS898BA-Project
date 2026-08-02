@@ -1,0 +1,99 @@
+{
+  "best_hyperparameters": {
+    "conf": 0.4,
+    "iou": 0.7,
+    "imgsz": 640
+  },
+  "reference_counts": {
+    "highway_720p": 10,
+    "street": 9
+  },
+  "day_full_vs_classical": {
+    "highway_720p": {
+      "full": {
+        "count": 10,
+        "mae": 0,
+        "fps": 25.49,
+        "tracks": 19
+      },
+      "raw": {
+        "count": 10,
+        "mae": 0,
+        "fps": 55.33,
+        "tracks": 18
+      },
+      "classical": {
+        "count": 13,
+        "mae": 3,
+        "fps": 115.03,
+        "tracks": 41
+      }
+    },
+    "street": {
+      "full": {
+        "count": 8,
+        "mae": 1,
+        "fps": 48.26,
+        "tracks": 34
+      },
+      "raw": {
+        "count": 8,
+        "mae": 1,
+        "fps": 60.98,
+        "tracks": 35
+      },
+      "classical": {
+        "count": 24,
+        "mae": 15,
+        "fps": 203.82,
+        "tracks": 209
+      }
+    }
+  },
+  "condition_mae_full_vs_raw": {
+    "highway_720p": {
+      "day": {
+        "full": 0,
+        "raw": 0
+      },
+      "night": {
+        "full": 0,
+        "raw": 0
+      },
+      "rain": {
+        "full": 0,
+        "raw": 1
+      },
+      "fog": {
+        "full": 0,
+        "raw": 0
+      },
+      "harsh_shadow": {
+        "full": 0,
+        "raw": 0
+      }
+    },
+    "street": {
+      "day": {
+        "full": 1,
+        "raw": 1
+      },
+      "night": {
+        "full": 1,
+        "raw": 1
+      },
+      "rain": {
+        "full": 1,
+        "raw": 1
+      },
+      "fog": {
+        "full": 1,
+        "raw": 1
+      },
+      "harsh_shadow": {
+        "full": 1,
+        "raw": 1
+      }
+    }
+  }
+}

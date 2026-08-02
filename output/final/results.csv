@@ -1,0 +1,53 @@
+kind,sweep,video,system,condition,conf,iou,imgsz,frames,fps,total_count,ref,mae,unique_tracks,per_class
+hp,conf,highway_720p,full,day,0.15,0.7,640,538,27.24,10,10,0,23,"{""car"": 8, ""truck"": 2}"
+hp,conf,highway_720p,full,day,0.25,0.7,640,538,27.79,10,10,0,25,"{""car"": 8, ""truck"": 2}"
+hp,conf,highway_720p,full,day,0.3,0.7,640,538,27.92,10,10,0,23,"{""car"": 8, ""truck"": 2}"
+hp,conf,highway_720p,full,day,0.4,0.7,640,538,28.02,10,10,0,19,"{""car"": 8, ""truck"": 2}"
+hp,conf,highway_720p,full,day,0.5,0.7,640,538,27.64,9,10,1,14,"{""car"": 7, ""truck"": 2}"
+hp,imgsz,highway_720p,full,day,0.3,0.7,416,538,35.43,9,10,1,20,"{""car"": 7, ""truck"": 2}"
+hp,imgsz,highway_720p,full,day,0.3,0.7,640,538,26.13,10,10,0,23,"{""car"": 8, ""truck"": 2}"
+hp,imgsz,highway_720p,full,day,0.3,0.7,800,538,23.09,10,10,0,19,"{""car"": 8, ""truck"": 2}"
+hp,iou,highway_720p,full,day,0.3,0.4,640,538,27.78,10,10,0,21,"{""car"": 8, ""truck"": 2}"
+hp,iou,highway_720p,full,day,0.3,0.5,640,538,27.96,10,10,0,21,"{""car"": 8, ""truck"": 2}"
+hp,iou,highway_720p,full,day,0.3,0.7,640,538,27.96,10,10,0,23,"{""car"": 8, ""truck"": 2}"
+hp,conf,street,full,day,0.15,0.7,640,905,48.18,8,9,1,56,"{""truck"": 2, ""car"": 6}"
+hp,conf,street,full,day,0.25,0.7,640,905,48.33,8,9,1,65,"{""truck"": 2, ""car"": 6}"
+hp,conf,street,full,day,0.3,0.7,640,905,48.5,8,9,1,56,"{""truck"": 2, ""car"": 6}"
+hp,conf,street,full,day,0.4,0.7,640,905,48.61,8,9,1,34,"{""truck"": 2, ""car"": 6}"
+hp,conf,street,full,day,0.5,0.7,640,905,48.59,8,9,1,29,"{""truck"": 1, ""car"": 7}"
+hp,imgsz,street,full,day,0.3,0.7,416,905,69.01,8,9,1,52,"{""truck"": 1, ""car"": 7}"
+hp,imgsz,street,full,day,0.3,0.7,640,905,47.82,8,9,1,56,"{""truck"": 2, ""car"": 6}"
+hp,imgsz,street,full,day,0.3,0.7,800,905,35.17,8,9,1,68,"{""car"": 8}"
+hp,iou,street,full,day,0.3,0.4,640,905,48.24,8,9,1,53,"{""truck"": 2, ""car"": 6}"
+hp,iou,street,full,day,0.3,0.5,640,905,48.29,8,9,1,49,"{""truck"": 2, ""car"": 6}"
+hp,iou,street,full,day,0.3,0.7,640,905,48.32,8,9,1,56,"{""truck"": 2, ""car"": 6}"
+condition,,highway_720p,full,day,0.4,0.7,640,538,25.49,10,10,0,19,"{""car"": 8, ""truck"": 2}"
+condition,,highway_720p,raw,day,0.4,0.7,640,538,55.33,10,10,0,18,"{""car"": 8, ""truck"": 2}"
+condition,,highway_720p,classical,day,,,,538,115.03,13,10,3,41,null
+condition,,highway_720p,full,night,0.4,0.7,640,538,18.55,10,10,0,18,"{""car"": 8, ""truck"": 2}"
+condition,,highway_720p,raw,night,0.4,0.7,640,538,28.95,10,10,0,15,"{""car"": 8, ""truck"": 2}"
+condition,,highway_720p,classical,night,,,,538,116.99,11,10,1,46,null
+condition,,highway_720p,full,rain,0.4,0.7,640,538,21.75,10,10,0,16,"{""car"": 8, ""truck"": 2}"
+condition,,highway_720p,raw,rain,0.4,0.7,640,538,34.99,9,10,1,18,"{""car"": 7, ""truck"": 2}"
+condition,,highway_720p,classical,rain,,,,538,119.42,13,10,3,43,null
+condition,,highway_720p,full,fog,0.4,0.7,640,538,26.79,10,10,0,18,"{""car"": 8, ""truck"": 2}"
+condition,,highway_720p,raw,fog,0.4,0.7,640,538,53.2,10,10,0,18,"{""car"": 8, ""truck"": 2}"
+condition,,highway_720p,classical,fog,,,,538,146.1,11,10,1,44,null
+condition,,highway_720p,full,harsh_shadow,0.4,0.7,640,538,25.85,10,10,0,19,"{""car"": 8, ""truck"": 2}"
+condition,,highway_720p,raw,harsh_shadow,0.4,0.7,640,538,48.45,10,10,0,20,"{""car"": 8, ""bus"": 1, ""truck"": 1}"
+condition,,highway_720p,classical,harsh_shadow,,,,538,112.7,13,10,3,43,null
+condition,,street,full,day,0.4,0.7,640,905,48.26,8,9,1,34,"{""truck"": 2, ""car"": 6}"
+condition,,street,raw,day,0.4,0.7,640,905,60.98,8,9,1,35,"{""truck"": 2, ""car"": 6}"
+condition,,street,classical,day,,,,905,203.82,24,9,15,209,null
+condition,,street,full,night,0.4,0.7,640,905,40.22,8,9,1,29,"{""truck"": 1, ""car"": 7}"
+condition,,street,raw,night,0.4,0.7,640,905,48.38,8,9,1,37,"{""truck"": 1, ""car"": 7}"
+condition,,street,classical,night,,,,905,375.7,13,9,4,61,null
+condition,,street,full,rain,0.4,0.7,640,905,42.31,8,9,1,36,"{""car"": 7, ""truck"": 1}"
+condition,,street,raw,rain,0.4,0.7,640,905,49.87,8,9,1,33,"{""car"": 7, ""truck"": 1}"
+condition,,street,classical,rain,,,,905,295.94,12,9,3,136,null
+condition,,street,full,fog,0.4,0.7,640,905,45.06,8,9,1,28,"{""car"": 8}"
+condition,,street,raw,fog,0.4,0.7,640,905,54.72,8,9,1,28,"{""car"": 8}"
+condition,,street,classical,fog,,,,905,381.74,16,9,7,90,null
+condition,,street,full,harsh_shadow,0.4,0.7,640,905,43.74,8,9,1,30,"{""truck"": 1, ""car"": 7}"
+condition,,street,raw,harsh_shadow,0.4,0.7,640,905,54.04,8,9,1,35,"{""truck"": 2, ""car"": 6}"
+condition,,street,classical,harsh_shadow,,,,905,277.34,10,9,1,102,null

@@ -1,0 +1,10 @@
+{
+  "video": "output/final/_tmp_street_night.mp4",
+  "method": "MOG2 + contour blobs + centroid tracker",
+  "frames": 905,
+  "elapsed_s": 2.41,
+  "fps": 375.7,
+  "total_count": 13,
+  "per_class": null,
+  "unique_tracks": 61
+}
