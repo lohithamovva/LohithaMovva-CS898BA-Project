@@ -173,7 +173,7 @@ stage) so engineering decisions are justified with data, as the rubric requires.
 - [x] Git repository named `LohithaMovva-CS898BA-Project`.
 - [x] Initial commit with a "Hello World" Python program.
 - [x] AI-usage tracking file (`AI_USAGE.md`).
-- [ ] Pitch presentation video (YouTube) + slide deck (outline in `SLIDES.md`).
+- [ ] Pitch presentation video (YouTube) + slide deck.
 
 ---
 

@@ -300,7 +300,7 @@ title(s, "Milestone 3 complete")
 bullets(s, [
     "**FINAL.md** — architecture, HPO, image-analysis eval, metrics, roadblocks",
     "**output/final/** — sweep + condition results, charts, annotated demos",
-    "**FINAL_DECK.pptx** — this deck; script in FINAL_SLIDES.md",
+    "**FINAL_DECK.pptx** — this deck",
     "Repo: **LohithaMovva-CS898BA-Project** — pitch → midterm → final",
 ], y=Inches(2.2), gap=16, size=18)
 box(s, Inches(0.8), Inches(5.2), Inches(11.73), Inches(1.2), fill=PANEL, round_=True)

@@ -160,7 +160,6 @@ distant vehicles at the warp boundary.
 | `src/classical_baseline.py` | MOG2 + blobs + centroid tracker baseline |
 | `src/run_experiments.py` | Runs baselines + all ablations, writes CSV/JSON/plots |
 | `output/midterm/` | Results: metrics, comparison charts, pipeline figure, annotated videos |
-| `MIDTERM_SLIDES.md` | Slide-by-slide outline / script for the midterm video |
 | `build_midterm_deck.py` | Generates `MIDTERM_DECK.pptx` |
 
 Reproduce everything:

@@ -211,7 +211,7 @@ Sample frames: `output/final/*/sample_frame.png`.
 | `src/count_vehicles.py` | Extended with `--conf`, `--iou`, `--imgsz`, optional frame transform |
 | `output/final/` | metrics, charts, annotated demos, `best_hyperparameters.json` |
 | `FINAL.md` | This report |
-| `FINAL_SLIDES.md` / `build_final_deck.py` / `FINAL_DECK.pptx` | Final presentation materials |
+| `build_final_deck.py` / `FINAL_DECK.pptx` | Final presentation materials |
 
 Reproduce:
 

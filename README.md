@@ -61,7 +61,6 @@ Under synthetic night/rain/fog/harsh-shadow stress, the deep pipeline keeps
 | `PITCH_DECK.pptx` | Milestone 1 slide deck |
 | `MIDTERM_DECK.pptx` / `build_midterm_deck.py` | Milestone 2 deck |
 | `FINAL_DECK.pptx` / `build_final_deck.py` | Milestone 3 deck |
-| `SLIDES.md` / `MIDTERM_SLIDES.md` / `FINAL_SLIDES.md` | Speaking scripts |
 | `AI_USAGE.md` | Log of AI tool usage |
 | `hello_world.py` | Initial commit Hello World program |
 
